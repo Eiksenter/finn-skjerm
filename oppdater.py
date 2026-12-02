@@ -27,33 +27,45 @@ def kr(p):
         return ""
 
 def les_side(side, kat):
-    ut = {}
+    # Ekstra info fra Finns strukturerte data (finnes bare på noen sider)
+    seo = {}
     m = re.search(r'<script[^>]*id="seoStructuredData"[^>]*>(.*?)</script>', side, re.S)
     if m:
-        data = json.loads(m.group(1))
-        for el in data.get("mainEntity", {}).get("itemListElement", []):
-            it = el.get("item", {})
-            kode = re.search(r"(\d+)\s*$", it.get("url", ""))
-            if not kode:
-                continue
-            ut[kode.group(1)] = {
-                "kat": kat, "tittel": it.get("name", ""), "kode": kode.group(1),
-                "pris": kr(it.get("offers", {}).get("price")),
-                "bilde": it.get("image", ""), "aar": "", "sted": "", "timer": ""}
+        try:
+            for el in json.loads(m.group(1)).get("mainEntity", {}).get("itemListElement", []):
+                it = el.get("item", {})
+                k = re.search(r"(\d+)\s*$", it.get("url", ""))
+                if k:
+                    seo[k.group(1)] = it
+        except Exception:
+            pass
+    ut = {}
     for blokk in side.split("<article")[1:]:
+        blokk = blokk.split("</article>")[0]
         kode = re.search(r'id="(\d{6,})"', blokk)
-        if not kode or kode.group(1) not in ut:
+        if not kode:
             continue
-        a = ut[kode.group(1)]
+        kode = kode.group(1)
+        alt = tekst(blokk)
+        if re.search(r"\bSolgt\b", alt):
+            continue                      # hopp over solgte annonser
+        it = seo.get(kode, {})
         h2 = re.search(r"<h2[^>]*>(.*?)</h2>(.*)", blokk, re.S)
-        rest = tekst(h2.group(2)) if h2 else tekst(blokk)
+        tittel = tekst(h2.group(1)) if h2 else it.get("name", "")
+        rest = tekst(h2.group(2)) if h2 else alt
+        bilde = re.search(r'src="(https://images\.finncdn\.no/[^"]+)"', blokk)
+        a = {"kat": kat, "tittel": tittel or it.get("name", ""), "kode": kode,
+             "pris": kr(it.get("offers", {}).get("price")) if it else "",
+             "bilde": bilde.group(1) if bilde else it.get("image", ""),
+             "aar": "", "sted": "", "timer": ""}
         aar = re.match(r"((?:19|20)\d{2})\b", rest)
         if aar:
             a["aar"] = aar.group(1)
+            rest = rest[aar.end():]
         sted = re.search(r"([A-Za-zÆØÅæøå\- ]+?) ∙ Eik Senteret", rest)
         if sted:
-            s = sted.group(1).strip().split(" ")[-1]
-            a["sted"] = STEDER.get(s, s)
+            st = sted.group(1).strip().split(" ")[-1]
+            a["sted"] = STEDER.get(st, st)
         t = re.search(r"(\d[\d\s]*) timer", rest)
         if t:
             a["timer"] = re.sub(r"\s", " ", t.group(1).strip()) + " timer"
@@ -61,6 +73,7 @@ def les_side(side, kat):
             p = re.search(r"(\d[\d\s]*) kr", rest)
             if p:
                 a["pris"] = re.sub(r"\s", " ", p.group(1).strip()) + " kr"
+        ut[kode] = a
     return ut
 
 alle = {}
