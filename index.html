@@ -38,6 +38,10 @@ h1{font-size:3.4vw;line-height:1.08;font-weight:800;text-wrap:balance}
 .linje{position:fixed;left:0;bottom:0;height:.7vh;background:var(--gul);width:0}
 .fade{animation:inn .8s ease both}
 @keyframes inn{from{opacity:0}to{opacity:1}}
+
+.film{position:fixed;inset:0;background:#000;display:none;z-index:5}
+.film.på{display:block}
+.film iframe,.film>div{position:absolute;inset:0;width:100%;height:100%;border:0}
 @media(prefers-reduced-motion:reduce){.bilde img,.fade{animation:none}}
 </style>
 </head>
@@ -54,7 +58,9 @@ h1{font-size:3.4vw;line-height:1.08;font-weight:800;text-wrap:balance}
   </div>
 </div>
 <div class="linje" id="linje"></div>
-<script>document.write('<script src="data.js?v=' + Date.now() + '"><\/script>');</script>
+<div class="film" id="film"><div id="spiller"></div></div>
+<script>document.write('<script src="data.js?v=' + Date.now() + '"><\/script><script src="filmer.js?v=' + Date.now() + '"><\/script>');</script>
+<script src="https://www.youtube.com/iframe_api"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script>
 {
@@ -64,7 +70,44 @@ h1{font-size:3.4vw;line-height:1.08;font-weight:800;text-wrap:balance}
   const $ = id => document.getElementById(id);
   const bildeUrl = a => String(a.bilde).replace(/\/dynamic\/[^/]+\//, '/dynamic/default/');  // alltid største bilde
   const finnUrl = a => `https://www.finn.no/${a.kode}`;
-  let i = -1, timer, qr = null;
+  let i = -1, timer, qr = null, vist = 0, filmNr = 0, spiller = null, filmTimer;
+  const filmer = (window.FILMER || []).filter(f => f && f.id);
+  const hverN = location.hash === '#filmtest' ? 1 : (window.ANNONSER_MELLOM_FILM || 6);
+  const maks = (window.MAKS_FILM_SEK || 120) * 1000;
+
+  function neste(){
+    vist++;
+    if (filmer.length && vist % hverN === 0 && window.YT && YT.Player) spillFilm();
+    else vis(i+1);
+  }
+
+  function spillFilm(){
+    const f = filmer[filmNr++ % filmer.length];
+    $('film').classList.add('på');
+    $('linje').style.width = '0';
+    let ferdig = false;
+    const slutt = () => {
+      if (ferdig) return; ferdig = true;
+      clearTimeout(filmTimer);
+      try { spiller && spiller.destroy(); } catch(e) {}
+      spiller = null;
+      $('film').innerHTML = '<div id="spiller"></div>';
+      $('film').classList.remove('på');
+      vis(i+1);
+    };
+    filmTimer = setTimeout(slutt, maks);
+    try {
+      spiller = new YT.Player('spiller', {
+        videoId: f.id,
+        playerVars: {autoplay: 1, mute: 1, controls: 0, rel: 0, playsinline: 1, modestbranding: 1, iv_load_policy: 3},
+        events: {
+          onReady: e => { e.target.mute(); e.target.playVideo(); },
+          onStateChange: e => { if (e.data === 0) slutt(); },
+          onError: slutt
+        }
+      });
+    } catch(e) { slutt(); }
+  }
 
   function vis(n){
     if(!liste.length) return;
@@ -93,7 +136,7 @@ h1{font-size:3.4vw;line-height:1.08;font-weight:800;text-wrap:balance}
     } else $('qrboks').style.visibility = 'hidden';
     const l = $('linje'); l.style.transition='none'; l.style.width='0'; l.offsetHeight;
     l.style.transition = `width ${SEK}s linear`; l.style.width='100%';
-    clearTimeout(timer); timer = setTimeout(() => vis(i+1), SEK*1000);
+    clearTimeout(timer); timer = setTimeout(neste, SEK*1000);
   }
 
   document.addEventListener('keydown', e => {
