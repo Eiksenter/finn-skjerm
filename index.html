@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eiksenteret – til salgs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: kraftig og lesbar på avstand, som et utstillingsskilt i butikken
+IDEA: plakat for én maskin om gangen
+PICTURE: stort bilde av maskinen, nesten hele skjermen
+COLOUR and TYPE: dyp skoggrønn, hvit tekst, gul pris; Archivo
+LAYOUT: bilde til venstre, info-panel til høyre, fremdriftslinje nederst
+*/
+:root{--bg:#0e2a20;--panel:#123628;--ink:#fff;--soft:#b9cfc4;--gul:#ffd21f}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;overflow:hidden;background:var(--bg);color:var(--ink);font-family:Archivo,Arial,sans-serif;cursor:none}
+.vis{display:grid;grid-template-columns:64fr 36fr;height:100vh}
+.bilde{position:relative;overflow:hidden;background:#000}
+.bilde .bak{position:absolute;inset:-5%;background-size:cover;background-position:center;filter:blur(40px) brightness(.55)}
+.bilde img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;animation:zoom 14s ease-out both}
+@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.05)}}
+.panel{background:var(--panel);display:flex;flex-direction:column;padding:5vh 3.2vw 4vh;gap:2.4vh}
+.kat{font-size:1.6vw;font-weight:700;color:var(--soft)}
+h1{font-size:3.4vw;line-height:1.08;font-weight:800;text-wrap:balance}
+.aar{font-size:2vw;color:var(--soft);font-weight:500}
+.pris{font-size:4.6vw;font-weight:800;color:var(--gul);line-height:1;white-space:nowrap;margin-top:1vh}
+.mva{font-size:1.1vw;color:var(--soft);margin-top:.6vh}
+.qr{margin-top:auto;display:flex;align-items:center;gap:1.4vw}
+.qr #kode{background:#fff;padding:.7vw;border-radius:.5vw;width:9.5vw;height:9.5vw}
+.qr #kode img,.qr #kode canvas{width:100%!important;height:100%!important}
+.qr p{font-size:1.35vw;line-height:1.3}
+.qr b{display:block;font-size:1.1vw;color:var(--soft);font-weight:500;margin-top:.5vh}
+.bunn{display:flex;justify-content:space-between;align-items:baseline;font-size:1.1vw;color:var(--soft);border-top:1px solid #2c5544;padding-top:1.6vh}
+.bunn strong{color:#fff;font-size:1.4vw}
+.linje{position:fixed;left:0;bottom:0;height:.7vh;background:var(--gul);width:0}
+.fade{animation:inn .8s ease both}
+@keyframes inn{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.bilde img,.fade{animation:none}}
+</style>
+</head>
+<body>
+<div class="vis" id="vis">
+  <div class="bilde"><div class="bak" id="bak"></div><img id="img" alt=""></div>
+  <div class="panel">
+    <div class="kat" id="kat">Laster annonser …</div>
+    <h1 id="tittel"></h1>
+    <div class="aar" id="aar"></div>
+    <div><div class="pris" id="pris"></div><div class="mva">Se annonsen for detaljer</div></div>
+    <div class="qr" id="qrboks"><div id="kode"></div><p>Skann og se annonsen på FINN<b id="finnkode"></b></p></div>
+    <div class="bunn"><strong>Eiksenteret</strong><span>Gjøvik · Dokka · Sarpsborg</span><span id="teller"></span></div>
+  </div>
+</div>
+<div class="linje" id="linje"></div>
+<script>document.write('<script src="data.js?v=' + Date.now() + '"><\/script>');</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+{
+  const SEK = 12;               // sekunder per annonse
+  const OPPFRISK_TIMER = 3;     // last inn siden på nytt (nye annonser) hver 3. time
+  const liste = (window.ANNONSER || []).slice();
+  const $ = id => document.getElementById(id);
+  const bildeUrl = a => a.bilde;
+  const finnUrl = a => `https://www.finn.no/${a.kode}`;
+  let i = -1, timer, qr = null;
+
+  function vis(n){
+    if(!liste.length) return;
+    i = (n + liste.length) % liste.length;
+    const a = liste[i];
+    const img = new Image();
+    img.onload = () => tegn(a, img.src);
+    img.onerror = () => { liste.splice(i,1); vis(i); };   // hopp over annonser uten bilde
+    img.src = bildeUrl(a);
+    const neste = liste[(i+1) % liste.length]; if(neste) new Image().src = bildeUrl(neste);
+  }
+
+  function tegn(a, src){
+    const el = $('img'); el.style.animation='none'; el.offsetHeight; el.style.animation='';
+    el.src = src; $('bak').style.backgroundImage = `url("${src}")`;
+    $('tittel').textContent = a.tittel;
+    $('aar').textContent = [a.aar ? `Årsmodell ${a.aar}` : '', a.timer].filter(Boolean).join(' · ');
+    $('kat').textContent = a.sted ? `${a.kat} · står hos Eiksenteret ${a.sted}` : a.kat;
+    $('pris').textContent = a.pris;
+    $('finnkode').textContent = `FINN-kode ${a.kode}`;
+    $('teller').textContent = `${i+1} / ${liste.length}`;
+    const p = document.querySelector('.panel'); p.classList.remove('fade'); p.offsetHeight; p.classList.add('fade');
+    if(window.QRCode){
+      $('kode').innerHTML = '';
+      qr = new QRCode($('kode'), {text: finnUrl(a), width: 256, height: 256, correctLevel: QRCode.CorrectLevel.M});
+    } else $('qrboks').style.visibility = 'hidden';
+    const l = $('linje'); l.style.transition='none'; l.style.width='0'; l.offsetHeight;
+    l.style.transition = `width ${SEK}s linear`; l.style.width='100%';
+    clearTimeout(timer); timer = setTimeout(() => vis(i+1), SEK*1000);
+  }
+
+  document.addEventListener('keydown', e => {
+    if(e.key==='ArrowRight') vis(i+1);
+    if(e.key==='ArrowLeft') vis(i-1);
+  });
+  setTimeout(() => location.reload(), OPPFRISK_TIMER*3600*1000);
+  vis(0);
+}
+</script>
+</body>
+</html>
