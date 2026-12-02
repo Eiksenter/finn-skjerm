@@ -62,7 +62,7 @@ h1{font-size:3.4vw;line-height:1.08;font-weight:800;text-wrap:balance}
   const OPPFRISK_TIMER = 3;     // last inn siden på nytt (nye annonser) hver 3. time
   const liste = (window.ANNONSER || []).slice();
   const $ = id => document.getElementById(id);
-  const bildeUrl = a => a.bilde;
+  const bildeUrl = a => String(a.bilde).replace(/\/dynamic\/[^/]+\//, '/dynamic/default/');  // alltid største bilde
   const finnUrl = a => `https://www.finn.no/${a.kode}`;
   let i = -1, timer, qr = null;
 
