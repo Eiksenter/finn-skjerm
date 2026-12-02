@@ -173,16 +173,6 @@ window.ANNONSER = [
 },
 {
 "kat": "Traktor",
-"tittel": "Massey Ferguson 1765 M Hydrostat",
-"kode": "454571291",
-"pris": "725 000 kr",
-"bilde": "https://images.finncdn.no/dynamic/default/item/454571291/26a4e99f-cc56-4637-b57d-d73e7ee35e09",
-"aar": "2024",
-"sted": "Sarpsborg",
-"timer": "95 timer"
-},
-{
-"kat": "Traktor",
 "tittel": "CASE IH MX120",
 "kode": "467108902",
 "pris": "225 000 kr",
@@ -192,13 +182,173 @@ window.ANNONSER = [
 "timer": "10 000 timer"
 },
 {
-"kat": "Traktor",
-"tittel": "CASE IH MXU 135 MC",
-"kode": "467181557",
-"pris": "390 000 kr",
-"bilde": "https://images.finncdn.no/dynamic/default/item/467181557/98c7e7df-c452-48bf-b9e2-ac502f8db195",
+"kat": "Maskiner og utstyr",
+"tittel": "Duport DW8748",
+"kode": "459788067",
+"pris": "140 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/459788067/383ecf1a-4366-459d-8f03-21ab166a87d1",
+"aar": "2017",
+"sted": "Sarpsborg",
+"timer": ""
+},
+{
+"kat": "Maskiner og utstyr",
+"tittel": "Dalen runballespyd",
+"kode": "481247692",
+"pris": "6 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/480w/item/481247692/425767ef-6758-44b8-ba57-4760434eb871",
+"aar": "",
+"sted": "Dokka",
+"timer": ""
+},
+{
+"kat": "Maskiner og utstyr",
+"tittel": "Balleklemme",
+"kode": "481246628",
+"pris": "10 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/481246628/f1301751-5f9e-4807-8c2f-2bdcc489d094",
+"aar": "",
+"sted": "Dokka",
+"timer": ""
+},
+{
+"kat": "Maskiner og utstyr",
+"tittel": "Snøfreser",
+"kode": "481245605",
+"pris": "19 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/481245605/1c5b697e-98ac-48c3-8ce1-949a52b240ea",
+"aar": "",
+"sted": "Dokka",
+"timer": ""
+},
+{
+"kat": "Maskiner og utstyr",
+"tittel": "Tellefsdal K70 HK 3100",
+"kode": "480751054",
+"pris": "109 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/480751054/32bbb704-711d-4d16-80d3-6cbfabb24c4a",
+"aar": "2017",
+"sted": "Sarpsborg",
+"timer": ""
+},
+{
+"kat": "Maskiner og utstyr",
+"tittel": "Danfoil Airboss",
+"kode": "463251023",
+"pris": "195 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/463251023/fab3d568-9a37-4950-945e-36aaccaebe35",
+"aar": "2010",
+"sted": "Sarpsborg",
+"timer": ""
+},
+{
+"kat": "Maskiner og utstyr",
+"tittel": "Junkkari 400 Elite Såmaskin",
+"kode": "478222765",
+"pris": "925 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/478222765/8f2c1197-c09f-476a-99ef-312afd1afd77",
+"aar": "",
+"sted": "Sarpsborg",
+"timer": ""
+},
+{
+"kat": "Maskiner og utstyr",
+"tittel": "Nokia Hakkapelitta 540/80-38, 440/80-28 Seip og pigg",
+"kode": "478221964",
+"pris": "95 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/478221964/5288cbb0-ad66-45b0-a7b8-6ae44288962d",
+"aar": "",
+"sted": "Sarpsborg",
+"timer": ""
+},
+{
+"kat": "Maskiner og utstyr",
+"tittel": "Vinterhjul Fendt 900 serie",
+"kode": "434565175",
+"pris": "35 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/434565175/9ccdbd6a-6a26-4d88-bd8a-3854f4cde514",
+"aar": "",
+"sted": "Sarpsborg",
+"timer": ""
+},
+{
+"kat": "Maskiner og utstyr",
+"tittel": "Lite brukt Amazone KE 3001 Special rotorharv .",
+"kode": "464226854",
+"pris": "150 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/464226854/43163b45-e022-4c76-b678-ce5ea562e0da",
+"aar": "2021",
+"sted": "Sarpsborg",
+"timer": ""
+},
+{
+"kat": "Maskiner og utstyr",
+"tittel": "POMI Miniwrap 100 – Perfekt for små firkantballer / Hestefôr",
+"kode": "452509617",
+"pris": "150 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/452509617/d2cf7516-a966-401e-add2-b4f44da71a95",
+"aar": "2011",
+"sted": "Sarpsborg",
+"timer": ""
+},
+{
+"kat": "Maskiner og utstyr",
+"tittel": "Ny Tuchel-Sweep Profi Champ feiekost, overligger selges gunstig.",
+"kode": "477838137",
+"pris": "119 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/477838137/b0f35c5b-618a-4c0a-916a-6cd8c789cbda",
+"aar": "2022",
+"sted": "Sarpsborg",
+"timer": ""
+},
+{
+"kat": "Maskiner og utstyr",
+"tittel": "Amazone UX 4300 24 meter bom.",
+"kode": "477766438",
+"pris": "350 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/477766438/349be07d-e2b4-449f-993c-02c4d6158c69",
 "aar": "2008",
 "sted": "Sarpsborg",
-"timer": "7 740 timer"
+"timer": ""
+},
+{
+"kat": "Maskiner og utstyr",
+"tittel": "John Deere 1550 Terrain Cut",
+"kode": "476641644",
+"pris": "105 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/476641644/b7011c44-43f7-48fb-accc-b10306dfb43c",
+"aar": "2015",
+"sted": "Sarpsborg",
+"timer": ""
+},
+{
+"kat": "Maskiner og utstyr",
+"tittel": "Lagersalg – nye og brukte dekk hos Eiksenteret Gjøvik!",
+"kode": "476529610",
+"pris": "10 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/476529610/6ba63cc1-907d-48f9-9755-9ac39ba0dc33",
+"aar": "",
+"sted": "Gjøvik",
+"timer": ""
+},
+{
+"kat": "Maskiner og utstyr",
+"tittel": "Junkkari S300 Plus såmaskin 2019 modell.",
+"kode": "467629958",
+"pris": "279 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/467629958/f757c436-f559-4b6f-9d0e-726469c2c824",
+"aar": "2019",
+"sted": "Sarpsborg",
+"timer": ""
+},
+{
+"kat": "Maskiner og utstyr",
+"tittel": "Beitepusser",
+"kode": "372294546",
+"pris": "23 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/372294546/99506a9f-6235-4424-ad8f-ad4fbbaf0d78",
+"aar": "",
+"sted": "Sarpsborg",
+"timer": ""
 }
 ];
