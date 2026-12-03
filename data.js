@@ -1,16 +1,6 @@
 // Annonser fra FINN – Eik Senteret (oppdateres automatisk hver morgen)
-window.OPPDATERT = "2026-12-02";
+window.OPPDATERT = "2026-12-03";
 window.ANNONSER = [
-{
-"kat": "Traktor",
-"tittel": "Massey Ferguson 6S.180 DYNA VT Limited Edition",
-"kode": "481727150",
-"pris": "1 490 000 kr",
-"bilde": "https://images.finncdn.no/dynamic/default/item/481727150/764533a9-a8c4-4da7-988b-87247bf695fb",
-"aar": "2024",
-"sted": "Gjøvik",
-"timer": "880 timer"
-},
 {
 "kat": "Traktor",
 "tittel": "Massey Ferguson 9S.425 Dyna VT EXCLUSIVE",
@@ -225,7 +215,7 @@ window.ANNONSER = [
 "kat": "Maskiner og utstyr",
 "tittel": "Tellefsdal K70 HK 3100",
 "kode": "480751054",
-"pris": "109 000 kr",
+"pris": "99 000 kr",
 "bilde": "https://images.finncdn.no/dynamic/default/item/480751054/32bbb704-711d-4d16-80d3-6cbfabb24c4a",
 "aar": "2017",
 "sted": "Sarpsborg",
