@@ -1,6 +1,26 @@
 // Annonser fra FINN – Eik Senteret (oppdateres automatisk hver morgen)
-window.OPPDATERT = "2026-12-03";
+window.OPPDATERT = "2026-12-04";
 window.ANNONSER = [
+{
+"kat": "Traktor",
+"tittel": "Valtra T214Direct",
+"kode": "467486702",
+"pris": "875 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/467486702/9c40decc-a95c-4cc8-8fd7-9c13450f1e0c",
+"aar": "2017",
+"sted": "Sarpsborg",
+"timer": "2 580 timer"
+},
+{
+"kat": "Traktor",
+"tittel": "Massey Ferguson 5713S Efficient D4",
+"kode": "482225042",
+"pris": "825 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/482225042/a30040ca-aa8a-4c47-8dae-6900f898a8a2",
+"aar": "2022",
+"sted": "Sarpsborg",
+"timer": "1 700 timer"
+},
 {
 "kat": "Traktor",
 "tittel": "Massey Ferguson 9S.425 Dyna VT EXCLUSIVE",
@@ -103,16 +123,6 @@ window.ANNONSER = [
 },
 {
 "kat": "Traktor",
-"tittel": "Valtra T214Direct",
-"kode": "467486702",
-"pris": "925 000 kr",
-"bilde": "https://images.finncdn.no/dynamic/default/item/467486702/b834c494-91c2-43bf-8303-14bd98c67e66",
-"aar": "2017",
-"sted": "Sarpsborg",
-"timer": "2 580 timer"
-},
-{
-"kat": "Traktor",
 "tittel": "CLAAS 460 ARION",
 "kode": "479905785",
 "pris": "775 000 kr",
@@ -170,6 +180,16 @@ window.ANNONSER = [
 "aar": "2006",
 "sted": "Sarpsborg",
 "timer": "10 000 timer"
+},
+{
+"kat": "Maskiner og utstyr",
+"tittel": "Hardi Navigator 3000 trailersprøyte",
+"kode": "481382975",
+"pris": "369 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/481382975/3f0230a6-f4b3-41c7-b75d-c89de88dfb90",
+"aar": "2015",
+"sted": "Sarpsborg",
+"timer": ""
 },
 {
 "kat": "Maskiner og utstyr",
