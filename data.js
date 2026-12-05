@@ -1,5 +1,5 @@
 // Annonser fra FINN – Eik Senteret (oppdateres automatisk hver morgen)
-window.OPPDATERT = "2026-12-04";
+window.OPPDATERT = "2026-12-05";
 window.ANNONSER = [
 {
 "kat": "Traktor",
@@ -145,7 +145,7 @@ window.ANNONSER = [
 "kat": "Traktor",
 "tittel": "Valtra A95",
 "kode": "479150608",
-"pris": "355 000 kr",
+"pris": "345 000 kr",
 "bilde": "https://images.finncdn.no/dynamic/default/item/479150608/bfce111f-c018-44be-a9ab-2b7720b87aa8",
 "aar": "2007",
 "sted": "Sarpsborg",
@@ -238,16 +238,6 @@ window.ANNONSER = [
 "pris": "99 000 kr",
 "bilde": "https://images.finncdn.no/dynamic/default/item/480751054/32bbb704-711d-4d16-80d3-6cbfabb24c4a",
 "aar": "2017",
-"sted": "Sarpsborg",
-"timer": ""
-},
-{
-"kat": "Maskiner og utstyr",
-"tittel": "Danfoil Airboss",
-"kode": "463251023",
-"pris": "195 000 kr",
-"bilde": "https://images.finncdn.no/dynamic/default/item/463251023/fab3d568-9a37-4950-945e-36aaccaebe35",
-"aar": "2010",
 "sted": "Sarpsborg",
 "timer": ""
 },
