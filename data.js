@@ -1,5 +1,5 @@
 // Annonser fra FINN – Eik Senteret (oppdateres automatisk hver morgen)
-window.OPPDATERT = "2026-12-07";
+window.OPPDATERT = "2026-12-08";
 window.ANNONSER = [
 {
 "kat": "Traktor",
@@ -183,6 +183,26 @@ window.ANNONSER = [
 },
 {
 "kat": "Maskiner og utstyr",
+"tittel": "Snøfreser",
+"kode": "481245605",
+"pris": "15 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/481245605/1c5b697e-98ac-48c3-8ce1-949a52b240ea",
+"aar": "",
+"sted": "Dokka",
+"timer": ""
+},
+{
+"kat": "Maskiner og utstyr",
+"tittel": "Lagersalg – nye og brukte dekk hos Eiksenteret Gjøvik!",
+"kode": "476529610",
+"pris": "10 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/476529610/6ba63cc1-907d-48f9-9755-9ac39ba0dc33",
+"aar": "",
+"sted": "Gjøvik",
+"timer": ""
+},
+{
+"kat": "Maskiner og utstyr",
 "tittel": "Hardi Navigator 3000 trailersprøyte",
 "kode": "481382975",
 "pris": "369 000 kr",
@@ -217,16 +237,6 @@ window.ANNONSER = [
 "kode": "481246628",
 "pris": "10 000 kr",
 "bilde": "https://images.finncdn.no/dynamic/default/item/481246628/f1301751-5f9e-4807-8c2f-2bdcc489d094",
-"aar": "",
-"sted": "Dokka",
-"timer": ""
-},
-{
-"kat": "Maskiner og utstyr",
-"tittel": "Snøfreser",
-"kode": "481245605",
-"pris": "19 000 kr",
-"bilde": "https://images.finncdn.no/dynamic/default/item/481245605/1c5b697e-98ac-48c3-8ce1-949a52b240ea",
 "aar": "",
 "sted": "Dokka",
 "timer": ""
@@ -319,16 +329,6 @@ window.ANNONSER = [
 "bilde": "https://images.finncdn.no/dynamic/default/item/476641644/b7011c44-43f7-48fb-accc-b10306dfb43c",
 "aar": "2015",
 "sted": "Sarpsborg",
-"timer": ""
-},
-{
-"kat": "Maskiner og utstyr",
-"tittel": "Lagersalg – nye og brukte dekk hos Eiksenteret Gjøvik!",
-"kode": "476529610",
-"pris": "10 000 kr",
-"bilde": "https://images.finncdn.no/dynamic/default/item/476529610/6ba63cc1-907d-48f9-9755-9ac39ba0dc33",
-"aar": "",
-"sted": "Gjøvik",
 "timer": ""
 },
 {
