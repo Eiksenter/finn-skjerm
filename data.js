@@ -1,5 +1,5 @@
 // Annonser fra FINN – Eik Senteret (oppdateres automatisk hver morgen)
-window.OPPDATERT = "2026-12-08";
+window.OPPDATERT = "2026-12-09";
 window.ANNONSER = [
 {
 "kat": "Traktor",
@@ -180,6 +180,26 @@ window.ANNONSER = [
 "aar": "2006",
 "sted": "Sarpsborg",
 "timer": "10 000 timer"
+},
+{
+"kat": "Maskiner og utstyr",
+"tittel": "Dalen 2012 totrinn snøfres",
+"kode": "482528507",
+"pris": "59 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/482528507/280c6bd4-26c7-4038-bc31-6555783247d8",
+"aar": "",
+"sted": "Gjøvik",
+"timer": ""
+},
+{
+"kat": "Maskiner og utstyr",
+"tittel": "Duun TF 236 totrinn fres som ny",
+"kode": "482528444",
+"pris": "65 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/482528444/c9c17097-1c58-44e5-a89f-64e39864ee20",
+"aar": "",
+"sted": "Gjøvik",
+"timer": ""
 },
 {
 "kat": "Maskiner og utstyr",
