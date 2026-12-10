@@ -1,5 +1,5 @@
 // Annonser fra FINN – Eik Senteret (oppdateres automatisk hver morgen)
-window.OPPDATERT = "2026-12-09";
+window.OPPDATERT = "2026-12-10";
 window.ANNONSER = [
 {
 "kat": "Traktor",
@@ -348,26 +348,6 @@ window.ANNONSER = [
 "pris": "105 000 kr",
 "bilde": "https://images.finncdn.no/dynamic/default/item/476641644/b7011c44-43f7-48fb-accc-b10306dfb43c",
 "aar": "2015",
-"sted": "Sarpsborg",
-"timer": ""
-},
-{
-"kat": "Maskiner og utstyr",
-"tittel": "Junkkari S300 Plus såmaskin 2019 modell.",
-"kode": "467629958",
-"pris": "279 000 kr",
-"bilde": "https://images.finncdn.no/dynamic/default/item/467629958/f757c436-f559-4b6f-9d0e-726469c2c824",
-"aar": "2019",
-"sted": "Sarpsborg",
-"timer": ""
-},
-{
-"kat": "Maskiner og utstyr",
-"tittel": "Beitepusser",
-"kode": "372294546",
-"pris": "23 000 kr",
-"bilde": "https://images.finncdn.no/dynamic/default/item/372294546/99506a9f-6235-4424-ad8f-ad4fbbaf0d78",
-"aar": "",
 "sted": "Sarpsborg",
 "timer": ""
 }
