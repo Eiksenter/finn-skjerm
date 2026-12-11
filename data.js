@@ -1,6 +1,26 @@
 // Annonser fra FINN – Eik Senteret (oppdateres automatisk hver morgen)
-window.OPPDATERT = "2026-12-10";
+window.OPPDATERT = "2026-12-11";
 window.ANNONSER = [
+{
+"kat": "Traktor",
+"tittel": "Massey Ferguson 1765 M Hydrostat",
+"kode": "482651388",
+"pris": "725 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/482651388/a43b0662-c4fb-46f4-896a-a0a17ac5075f",
+"aar": "2024",
+"sted": "Gjøvik",
+"timer": "98 timer"
+},
+{
+"kat": "Traktor",
+"tittel": "Massey Ferguson 5711M D4",
+"kode": "482646194",
+"pris": "695 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/482646194/670f2ae5-24c7-4bd9-a523-819265bb50c3",
+"aar": "2023",
+"sted": "Sarpsborg",
+"timer": "1 775 timer"
+},
 {
 "kat": "Traktor",
 "tittel": "Valtra T214Direct",
@@ -180,6 +200,26 @@ window.ANNONSER = [
 "aar": "2006",
 "sted": "Sarpsborg",
 "timer": "10 000 timer"
+},
+{
+"kat": "Maskiner og utstyr",
+"tittel": "Komplett sett Nokian TRI2 med pigg",
+"kode": "482653863",
+"pris": "50 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/482653863/4402068e-841b-4a04-8577-da1fbaade69a",
+"aar": "",
+"sted": "Sarpsborg",
+"timer": ""
+},
+{
+"kat": "Maskiner og utstyr",
+"tittel": "Orkel TX100",
+"kode": "482651654",
+"pris": "210 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/482651654/066ab5cd-5a3e-4bb4-92b9-244031f28cbb",
+"aar": "2024",
+"sted": "Sarpsborg",
+"timer": ""
 },
 {
 "kat": "Maskiner og utstyr",
