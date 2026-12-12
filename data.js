@@ -1,5 +1,5 @@
 // Annonser fra FINN – Eik Senteret (oppdateres automatisk hver morgen)
-window.OPPDATERT = "2026-12-11";
+window.OPPDATERT = "2026-12-12";
 window.ANNONSER = [
 {
 "kat": "Traktor",
@@ -25,7 +25,7 @@ window.ANNONSER = [
 "kat": "Traktor",
 "tittel": "Valtra T214Direct",
 "kode": "467486702",
-"pris": "875 000 kr",
+"pris": "849 000 kr",
 "bilde": "https://images.finncdn.no/dynamic/default/item/467486702/9c40decc-a95c-4cc8-8fd7-9c13450f1e0c",
 "aar": "2017",
 "sted": "Sarpsborg",
@@ -165,7 +165,7 @@ window.ANNONSER = [
 "kat": "Traktor",
 "tittel": "Valtra A95",
 "kode": "479150608",
-"pris": "345 000 kr",
+"pris": "335 000 kr",
 "bilde": "https://images.finncdn.no/dynamic/default/item/479150608/bfce111f-c018-44be-a9ab-2b7720b87aa8",
 "aar": "2007",
 "sted": "Sarpsborg",
@@ -190,26 +190,6 @@ window.ANNONSER = [
 "aar": "2023",
 "sted": "Halden",
 "timer": "525 timer"
-},
-{
-"kat": "Traktor",
-"tittel": "CASE IH MX120",
-"kode": "467108902",
-"pris": "225 000 kr",
-"bilde": "https://images.finncdn.no/dynamic/default/item/467108902/8f9ae689-a516-42d1-83ec-3ebbfc7a217c",
-"aar": "2006",
-"sted": "Sarpsborg",
-"timer": "10 000 timer"
-},
-{
-"kat": "Maskiner og utstyr",
-"tittel": "Komplett sett Nokian TRI2 med pigg",
-"kode": "482653863",
-"pris": "50 000 kr",
-"bilde": "https://images.finncdn.no/dynamic/default/item/482653863/4402068e-841b-4a04-8577-da1fbaade69a",
-"aar": "",
-"sted": "Sarpsborg",
-"timer": ""
 },
 {
 "kat": "Maskiner og utstyr",
