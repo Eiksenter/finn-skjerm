@@ -82,6 +82,7 @@ h1{font-size:3.4vw;line-height:1.08;font-weight:800;text-wrap:balance}
   }
 
   function spillFilm(){
+    sistBevegelse = Date.now();
     const f = filmer[filmNr++ % filmer.length];
     $('film').classList.add('på');
     $('linje').style.width = '0';
@@ -109,18 +110,31 @@ h1{font-size:3.4vw;line-height:1.08;font-weight:800;text-wrap:balance}
     } catch(e) { slutt(); }
   }
 
+  let sistBevegelse = Date.now(), lasteNr = 0;
+
+  // Last siden på nytt bare når nettet faktisk virker (ellers fortsetter vi som før)
+  function trygOmlasting(){
+    fetch('data.js?sjekk=' + Date.now(), {cache: 'no-store'})
+      .then(r => { if (r.ok) location.reload(); else vis(i+1); })
+      .catch(() => vis(i+1));
+  }
+
   function vis(n){
-    if(!liste.length) return;
+    if(!liste.length){ setTimeout(trygOmlasting, 60000); return; }
     i = (n + liste.length) % liste.length;
     const a = liste[i];
+    const mitt = ++lasteNr;
     const img = new Image();
-    img.onload = () => tegn(a, img.src);
-    img.onerror = () => { liste.splice(i,1); vis(i); };   // hopp over annonser uten bilde
+    const gåVidere = () => { if (mitt === lasteNr) vis(i+1); };
+    const tidsfrist = setTimeout(gåVidere, 10000);              // bilde som henger: hopp videre etter 10 sek
+    img.onload = () => { clearTimeout(tidsfrist); if (mitt === lasteNr) tegn(a, img.src); };
+    img.onerror = () => { clearTimeout(tidsfrist); gåVidere(); }; // bilde som feiler: hopp videre
     img.src = bildeUrl(a);
     const neste = liste[(i+1) % liste.length]; if(neste) new Image().src = bildeUrl(neste);
   }
 
   function tegn(a, src){
+    sistBevegelse = Date.now();
     const el = $('img'); el.style.animation='none'; el.offsetHeight; el.style.animation='';
     el.src = src; $('bak').style.backgroundImage = `url("${src}")`;
     $('tittel').textContent = a.tittel;
@@ -143,7 +157,14 @@ h1{font-size:3.4vw;line-height:1.08;font-weight:800;text-wrap:balance}
     if(e.key==='ArrowRight') vis(i+1);
     if(e.key==='ArrowLeft') vis(i-1);
   });
-  setTimeout(() => location.reload(), OPPFRISK_TIMER*3600*1000);
+  setInterval(trygOmlasting, OPPFRISK_TIMER*3600*1000);      // hent nye annonser jevnlig
+  // Vaktbikkje: står skjermen stille for lenge, går den videre / starter på nytt
+  setInterval(() => {
+    const stille = Date.now() - sistBevegelse;
+    if (stille > maks + 60000) trygOmlasting();
+    else if (stille > SEK*1000*3 && !$('film').classList.contains('på')) vis(i+1);
+  }, 15000);
+  window.addEventListener('error', () => setTimeout(() => { if (Date.now() - sistBevegelse > SEK*1000*2) vis(i+1); }, 5000));
   vis(0);
 }
 </script>
