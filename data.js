@@ -1,5 +1,5 @@
 // Annonser fra FINN – Eik Senteret (oppdateres automatisk hver morgen)
-window.OPPDATERT = "2026-12-13";
+window.OPPDATERT = "2026-12-14";
 window.ANNONSER = [
 {
 "kat": "Traktor",
@@ -193,6 +193,16 @@ window.ANNONSER = [
 },
 {
 "kat": "Maskiner og utstyr",
+"tittel": "Beitepusser",
+"kode": "372294546",
+"pris": "23 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/372294546/99506a9f-6235-4424-ad8f-ad4fbbaf0d78",
+"aar": "",
+"sted": "Sarpsborg",
+"timer": ""
+},
+{
+"kat": "Maskiner og utstyr",
 "tittel": "Orkel TX100",
 "kode": "482651654",
 "pris": "210 000 kr",
@@ -239,16 +249,6 @@ window.ANNONSER = [
 "bilde": "https://images.finncdn.no/dynamic/default/item/476529610/6ba63cc1-907d-48f9-9755-9ac39ba0dc33",
 "aar": "",
 "sted": "Gjøvik",
-"timer": ""
-},
-{
-"kat": "Maskiner og utstyr",
-"tittel": "Hardi Navigator 3000 trailersprøyte",
-"kode": "481382975",
-"pris": "369 000 kr",
-"bilde": "https://images.finncdn.no/dynamic/default/item/481382975/3f0230a6-f4b3-41c7-b75d-c89de88dfb90",
-"aar": "2015",
-"sted": "Sarpsborg",
 "timer": ""
 },
 {
