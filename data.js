@@ -1,6 +1,46 @@
 // Annonser fra FINN – Eik Senteret (oppdateres automatisk hver morgen)
-window.OPPDATERT = "2026-12-14";
+window.OPPDATERT = "2026-12-15";
 window.ANNONSER = [
+{
+"kat": "Traktor",
+"tittel": "Massey Ferguson 9S.425 Dyna VT EXCLUSIVE",
+"kode": "482872575",
+"pris": "2 650 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/482872575/5f555bc2-9cf2-4253-94aa-9b9ff8b4550f",
+"aar": "2025",
+"sted": "Gjøvik",
+"timer": "361 timer"
+},
+{
+"kat": "Traktor",
+"tittel": "Massey Ferguson 5713SL",
+"kode": "482875950",
+"pris": "699 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/482875950/89e1b367-7a2f-404d-a439-df68a3703dda",
+"aar": "2017",
+"sted": "Gjøvik",
+"timer": "6 136 timer"
+},
+{
+"kat": "Traktor",
+"tittel": "Massey Ferguson 5M.145",
+"kode": "482867670",
+"pris": "1 115 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/482867670/61c25900-62f0-435b-ba63-1e1e69c1b47b",
+"aar": "2025",
+"sted": "Sarpsborg",
+"timer": "185 timer"
+},
+{
+"kat": "Traktor",
+"tittel": "John Deere R6125",
+"kode": "482858701",
+"pris": "699 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/482858701/93090b43-89c1-4625-acc4-aeaed49056ee",
+"aar": "2013",
+"sted": "Gjøvik",
+"timer": "3 720 timer"
+},
 {
 "kat": "Traktor",
 "tittel": "Massey Ferguson 1765 M Hydrostat",
@@ -40,16 +80,6 @@ window.ANNONSER = [
 "aar": "2022",
 "sted": "Sarpsborg",
 "timer": "1 700 timer"
-},
-{
-"kat": "Traktor",
-"tittel": "Massey Ferguson 9S.425 Dyna VT EXCLUSIVE",
-"kode": "481726579",
-"pris": "2 895 000 kr",
-"bilde": "https://images.finncdn.no/dynamic/default/item/481726579/0d48ef54-518b-4d18-8a1c-8e20faa73b9b",
-"aar": "2025",
-"sted": "Gjøvik",
-"timer": "200 timer"
 },
 {
 "kat": "Traktor",
@@ -190,6 +220,26 @@ window.ANNONSER = [
 "aar": "2023",
 "sted": "Halden",
 "timer": "525 timer"
+},
+{
+"kat": "Maskiner og utstyr",
+"tittel": "Hardi",
+"kode": "482874197",
+"pris": "6 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/482874197/8aead0e0-eae7-46dc-b054-27110ae21628",
+"aar": "",
+"sted": "Gjøvik",
+"timer": ""
+},
+{
+"kat": "Maskiner og utstyr",
+"tittel": "Kunstgjødselspreder",
+"kode": "482873098",
+"pris": "39 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/482873098/d67d975d-3a41-4b03-baad-16e668fed0f6",
+"aar": "",
+"sted": "Gjøvik",
+"timer": ""
 },
 {
 "kat": "Maskiner og utstyr",
