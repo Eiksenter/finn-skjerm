@@ -1,15 +1,15 @@
 // Annonser fra FINN – Eik Senteret (oppdateres automatisk hver morgen)
-window.OPPDATERT = "2026-12-15";
+window.OPPDATERT = "2026-12-16";
 window.ANNONSER = [
 {
 "kat": "Traktor",
-"tittel": "Massey Ferguson 9S.425 Dyna VT EXCLUSIVE",
-"kode": "482872575",
-"pris": "2 650 000 kr",
-"bilde": "https://images.finncdn.no/dynamic/default/item/482872575/5f555bc2-9cf2-4253-94aa-9b9ff8b4550f",
-"aar": "2025",
+"tittel": "John Deere R6125",
+"kode": "482858701",
+"pris": "699 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/482858701/93090b43-89c1-4625-acc4-aeaed49056ee",
+"aar": "2013",
 "sted": "Gjøvik",
-"timer": "361 timer"
+"timer": "3 720 timer"
 },
 {
 "kat": "Traktor",
@@ -23,6 +23,16 @@ window.ANNONSER = [
 },
 {
 "kat": "Traktor",
+"tittel": "Massey Ferguson 9S.425 Dyna VT EXCLUSIVE",
+"kode": "482872575",
+"pris": "2 650 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/482872575/5f555bc2-9cf2-4253-94aa-9b9ff8b4550f",
+"aar": "2025",
+"sted": "Gjøvik",
+"timer": "361 timer"
+},
+{
+"kat": "Traktor",
 "tittel": "Massey Ferguson 5M.145",
 "kode": "482867670",
 "pris": "1 115 000 kr",
@@ -30,16 +40,6 @@ window.ANNONSER = [
 "aar": "2025",
 "sted": "Sarpsborg",
 "timer": "185 timer"
-},
-{
-"kat": "Traktor",
-"tittel": "John Deere R6125",
-"kode": "482858701",
-"pris": "699 000 kr",
-"bilde": "https://images.finncdn.no/dynamic/default/item/482858701/93090b43-89c1-4625-acc4-aeaed49056ee",
-"aar": "2013",
-"sted": "Gjøvik",
-"timer": "3 720 timer"
 },
 {
 "kat": "Traktor",
