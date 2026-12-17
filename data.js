@@ -1,5 +1,5 @@
 // Annonser fra FINN – Eik Senteret (oppdateres automatisk hver morgen)
-window.OPPDATERT = "2026-12-16";
+window.OPPDATERT = "2026-12-17";
 window.ANNONSER = [
 {
 "kat": "Traktor",
@@ -10,6 +10,16 @@ window.ANNONSER = [
 "aar": "2013",
 "sted": "Gjøvik",
 "timer": "3 720 timer"
+},
+{
+"kat": "Traktor",
+"tittel": "Massey Ferguson 4710M",
+"kode": "482964456",
+"pris": "725 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/482964456/6e81089b-c6df-4884-8a3a-dc106d1854d6",
+"aar": "2024",
+"sted": "Sarpsborg",
+"timer": "370 timer"
 },
 {
 "kat": "Traktor",
@@ -223,6 +233,26 @@ window.ANNONSER = [
 },
 {
 "kat": "Maskiner og utstyr",
+"tittel": "Zuideberg fronthydraulikk som passer til Valtra A75-95",
+"kode": "482973539",
+"pris": "30 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/482973539/6084d0c5-7bef-415f-bc30-cb420bcfa606",
+"aar": "2024",
+"sted": "Sarpsborg",
+"timer": ""
+},
+{
+"kat": "Maskiner og utstyr",
+"tittel": "Hardi Navigator 3000",
+"kode": "482962313",
+"pris": "295 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/482962313/91486ea5-7cf4-4968-8eb0-a49f04862baf",
+"aar": "2012",
+"sted": "Sarpsborg",
+"timer": ""
+},
+{
+"kat": "Maskiner og utstyr",
 "tittel": "Hardi",
 "kode": "482874197",
 "pris": "6 000 kr",
@@ -255,7 +285,7 @@ window.ANNONSER = [
 "kat": "Maskiner og utstyr",
 "tittel": "Orkel TX100",
 "kode": "482651654",
-"pris": "210 000 kr",
+"pris": "199 000 kr",
 "bilde": "https://images.finncdn.no/dynamic/default/item/482651654/066ab5cd-5a3e-4bb4-92b9-244031f28cbb",
 "aar": "2024",
 "sted": "Sarpsborg",
@@ -408,16 +438,6 @@ window.ANNONSER = [
 "pris": "350 000 kr",
 "bilde": "https://images.finncdn.no/dynamic/default/item/477766438/349be07d-e2b4-449f-993c-02c4d6158c69",
 "aar": "2008",
-"sted": "Sarpsborg",
-"timer": ""
-},
-{
-"kat": "Maskiner og utstyr",
-"tittel": "John Deere 1550 Terrain Cut",
-"kode": "476641644",
-"pris": "105 000 kr",
-"bilde": "https://images.finncdn.no/dynamic/default/item/476641644/b7011c44-43f7-48fb-accc-b10306dfb43c",
-"aar": "2015",
 "sted": "Sarpsborg",
 "timer": ""
 }
