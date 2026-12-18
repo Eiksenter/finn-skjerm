@@ -1,15 +1,35 @@
 // Annonser fra FINN – Eik Senteret (oppdateres automatisk hver morgen)
-window.OPPDATERT = "2026-12-17";
+window.OPPDATERT = "2026-12-18";
 window.ANNONSER = [
 {
 "kat": "Traktor",
-"tittel": "John Deere R6125",
-"kode": "482858701",
-"pris": "699 000 kr",
-"bilde": "https://images.finncdn.no/dynamic/default/item/482858701/93090b43-89c1-4625-acc4-aeaed49056ee",
-"aar": "2013",
+"tittel": "Massey Ferguson 390T",
+"kode": "481244660",
+"pris": "185 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/481244660/89800caa-a102-46e9-b609-fc612cd59120",
+"aar": "1987",
+"sted": "Dokka",
+"timer": "5 400 timer"
+},
+{
+"kat": "Traktor",
+"tittel": "CLAAS 460 ARION",
+"kode": "479905785",
+"pris": "750 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/479905785/94d7b0d2-a4a2-476a-85c5-4ec7b488003b",
+"aar": "2018",
+"sted": "Sarpsborg",
+"timer": "1 653 timer"
+},
+{
+"kat": "Traktor",
+"tittel": "Massey Ferguson 5m-145",
+"kode": "483017320",
+"pris": "1 070 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/483017320/5ada4999-d4ea-472a-96a8-4e57a7f4f9f0",
+"aar": "2026",
 "sted": "Gjøvik",
-"timer": "3 720 timer"
+"timer": "240 timer"
 },
 {
 "kat": "Traktor",
@@ -25,8 +45,8 @@ window.ANNONSER = [
 "kat": "Traktor",
 "tittel": "Massey Ferguson 5713SL",
 "kode": "482875950",
-"pris": "699 000 kr",
-"bilde": "https://images.finncdn.no/dynamic/default/item/482875950/89e1b367-7a2f-404d-a439-df68a3703dda",
+"pris": "649 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/482875950/86091823-c9a8-4f3b-9312-1bb29277333c",
 "aar": "2017",
 "sted": "Gjøvik",
 "timer": "6 136 timer"
@@ -50,6 +70,16 @@ window.ANNONSER = [
 "aar": "2025",
 "sted": "Sarpsborg",
 "timer": "185 timer"
+},
+{
+"kat": "Traktor",
+"tittel": "John Deere R6125",
+"kode": "482858701",
+"pris": "699 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/482858701/93090b43-89c1-4625-acc4-aeaed49056ee",
+"aar": "2013",
+"sted": "Gjøvik",
+"timer": "3 720 timer"
 },
 {
 "kat": "Traktor",
@@ -123,16 +153,6 @@ window.ANNONSER = [
 },
 {
 "kat": "Traktor",
-"tittel": "Massey Ferguson 390T",
-"kode": "481244660",
-"pris": "195 000 kr",
-"bilde": "https://images.finncdn.no/dynamic/default/item/481244660/89800caa-a102-46e9-b609-fc612cd59120",
-"aar": "1987",
-"sted": "Dokka",
-"timer": "5 400 timer"
-},
-{
-"kat": "Traktor",
 "tittel": "Fendt 724 Gen 6",
 "kode": "480235937",
 "pris": "1 995 000 kr",
@@ -180,16 +200,6 @@ window.ANNONSER = [
 "aar": "2018",
 "sted": "Sarpsborg",
 "timer": "5 716 timer"
-},
-{
-"kat": "Traktor",
-"tittel": "CLAAS 460 ARION",
-"kode": "479905785",
-"pris": "775 000 kr",
-"bilde": "https://images.finncdn.no/dynamic/default/item/479905785/94d7b0d2-a4a2-476a-85c5-4ec7b488003b",
-"aar": "2018",
-"sted": "Sarpsborg",
-"timer": "1 653 timer"
 },
 {
 "kat": "Traktor",
