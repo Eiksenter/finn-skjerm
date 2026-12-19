@@ -1,5 +1,5 @@
 // Annonser fra FINN – Eik Senteret (oppdateres automatisk hver morgen)
-window.OPPDATERT = "2026-12-18";
+window.OPPDATERT = "2026-12-19";
 window.ANNONSER = [
 {
 "kat": "Traktor",
@@ -243,6 +243,16 @@ window.ANNONSER = [
 },
 {
 "kat": "Maskiner og utstyr",
+"tittel": "Vinterdekksett",
+"kode": "483058340",
+"pris": "59 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/483058340/5bb1fc47-3f02-4be3-989d-f71fdd2fd916",
+"aar": "",
+"sted": "Gjøvik",
+"timer": ""
+},
+{
+"kat": "Maskiner og utstyr",
 "tittel": "Zuideberg fronthydraulikk som passer til Valtra A75-95",
 "kode": "482973539",
 "pris": "30 000 kr",
@@ -259,16 +269,6 @@ window.ANNONSER = [
 "bilde": "https://images.finncdn.no/dynamic/default/item/482962313/91486ea5-7cf4-4968-8eb0-a49f04862baf",
 "aar": "2012",
 "sted": "Sarpsborg",
-"timer": ""
-},
-{
-"kat": "Maskiner og utstyr",
-"tittel": "Hardi",
-"kode": "482874197",
-"pris": "6 000 kr",
-"bilde": "https://images.finncdn.no/dynamic/default/item/482874197/8aead0e0-eae7-46dc-b054-27110ae21628",
-"aar": "",
-"sted": "Gjøvik",
 "timer": ""
 },
 {
@@ -325,7 +325,7 @@ window.ANNONSER = [
 "kat": "Maskiner og utstyr",
 "tittel": "Snøfreser",
 "kode": "481245605",
-"pris": "15 000 kr",
+"pris": "12 000 kr",
 "bilde": "https://images.finncdn.no/dynamic/default/item/481245605/1c5b697e-98ac-48c3-8ce1-949a52b240ea",
 "aar": "",
 "sted": "Dokka",
