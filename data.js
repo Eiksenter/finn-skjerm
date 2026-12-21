@@ -1,16 +1,6 @@
 // Annonser fra FINN – Eik Senteret (oppdateres automatisk hver morgen)
-window.OPPDATERT = "2026-12-20";
+window.OPPDATERT = "2026-12-21";
 window.ANNONSER = [
-{
-"kat": "Traktor",
-"tittel": "Massey Ferguson 390T",
-"kode": "481244660",
-"pris": "185 000 kr",
-"bilde": "https://images.finncdn.no/dynamic/default/item/481244660/89800caa-a102-46e9-b609-fc612cd59120",
-"aar": "1987",
-"sted": "Dokka",
-"timer": "5 400 timer"
-},
 {
 "kat": "Traktor",
 "tittel": "CLAAS 460 ARION",
@@ -150,6 +140,16 @@ window.ANNONSER = [
 "aar": "2019",
 "sted": "Sarpsborg",
 "timer": "5 263 timer"
+},
+{
+"kat": "Traktor",
+"tittel": "Massey Ferguson 390T",
+"kode": "481244660",
+"pris": "185 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/481244660/89800caa-a102-46e9-b609-fc612cd59120",
+"aar": "1987",
+"sted": "Dokka",
+"timer": "5 400 timer"
 },
 {
 "kat": "Traktor",
