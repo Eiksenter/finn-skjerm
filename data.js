@@ -1,6 +1,16 @@
 // Annonser fra FINN – Eik Senteret (oppdateres automatisk hver morgen)
-window.OPPDATERT = "2026-12-21";
+window.OPPDATERT = "2026-12-22";
 window.ANNONSER = [
+{
+"kat": "Traktor",
+"tittel": "John Deere 7310R",
+"kode": "483190814",
+"pris": "1 175 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/483190814/752ac949-9671-4f1b-8b78-545ae8820805",
+"aar": "2017",
+"sted": "Sarpsborg",
+"timer": "6 122 timer"
+},
 {
 "kat": "Traktor",
 "tittel": "CLAAS 460 ARION",
@@ -109,7 +119,7 @@ window.ANNONSER = [
 "bilde": "https://images.finncdn.no/dynamic/default/item/482225042/a30040ca-aa8a-4c47-8dae-6900f898a8a2",
 "aar": "2022",
 "sted": "Sarpsborg",
-"timer": "1 700 timer"
+"timer": "1 800 timer"
 },
 {
 "kat": "Traktor",
