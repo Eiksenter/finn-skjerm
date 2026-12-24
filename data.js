@@ -1,6 +1,16 @@
 // Annonser fra FINN – Eik Senteret (oppdateres automatisk hver morgen)
-window.OPPDATERT = "2026-12-23";
+window.OPPDATERT = "2026-12-24";
 window.ANNONSER = [
+{
+"kat": "Traktor",
+"tittel": "Valtra A134",
+"kode": "477772633",
+"pris": "580 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/477772633/71a15701-6df6-4c13-b375-6894141dcd28",
+"aar": "2020",
+"sted": "Sarpsborg",
+"timer": "2 494 timer"
+},
 {
 "kat": "Traktor",
 "tittel": "John Deere 7310R",
@@ -76,7 +86,7 @@ window.ANNONSER = [
 "tittel": "John Deere R6125",
 "kode": "482858701",
 "pris": "699 000 kr",
-"bilde": "https://images.finncdn.no/dynamic/default/item/482858701/93090b43-89c1-4625-acc4-aeaed49056ee",
+"bilde": "https://images.finncdn.no/dynamic/default/item/482858701/060c1ac7-4c6f-4f2f-b326-532430ad1ce7",
 "aar": "2013",
 "sted": "Gjøvik",
 "timer": "3 720 timer"
@@ -193,16 +203,6 @@ window.ANNONSER = [
 },
 {
 "kat": "Traktor",
-"tittel": "Valtra A134",
-"kode": "477772633",
-"pris": "595 000 kr",
-"bilde": "https://images.finncdn.no/dynamic/default/item/477772633/037412bc-6b8e-4f2d-87ea-ecf0bc659729",
-"aar": "2020",
-"sted": "Sarpsborg",
-"timer": "2 494 timer"
-},
-{
-"kat": "Traktor",
 "tittel": "Valtra T234Direct",
 "kode": "478000760",
 "pris": "795 000 kr",
@@ -250,6 +250,36 @@ window.ANNONSER = [
 "aar": "2023",
 "sted": "Halden",
 "timer": "525 timer"
+},
+{
+"kat": "Maskiner og utstyr",
+"tittel": "Ny Tuchel-Sweep Profi Champ feiekost, overligger selges gunstig.",
+"kode": "477838137",
+"pris": "110 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/477838137/e28bad28-fa19-44fc-97d8-0906378bc27e",
+"aar": "2022",
+"sted": "Sarpsborg",
+"timer": ""
+},
+{
+"kat": "Maskiner og utstyr",
+"tittel": "Lite brukt Amazone KE 3001 Special rotorharv .",
+"kode": "464226854",
+"pris": "140 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/464226854/5df6cc2e-4e69-4f3e-8473-a71f93853d11",
+"aar": "2021",
+"sted": "Sarpsborg",
+"timer": ""
+},
+{
+"kat": "Maskiner og utstyr",
+"tittel": "Tokvam SMA 1100 med mengdereguleringsventil.",
+"kode": "483274825",
+"pris": "28 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/483274825/1692ce5a-d27e-46f0-9396-252c4cd9bd05",
+"aar": "2013",
+"sted": "Sarpsborg",
+"timer": ""
 },
 {
 "kat": "Maskiner og utstyr",
@@ -423,31 +453,11 @@ window.ANNONSER = [
 },
 {
 "kat": "Maskiner og utstyr",
-"tittel": "Lite brukt Amazone KE 3001 Special rotorharv .",
-"kode": "464226854",
-"pris": "150 000 kr",
-"bilde": "https://images.finncdn.no/dynamic/default/item/464226854/43163b45-e022-4c76-b678-ce5ea562e0da",
-"aar": "2021",
-"sted": "Sarpsborg",
-"timer": ""
-},
-{
-"kat": "Maskiner og utstyr",
 "tittel": "POMI Miniwrap 100 – Perfekt for små firkantballer / Hestefôr",
 "kode": "452509617",
 "pris": "150 000 kr",
 "bilde": "https://images.finncdn.no/dynamic/default/item/452509617/d2cf7516-a966-401e-add2-b4f44da71a95",
 "aar": "2011",
-"sted": "Sarpsborg",
-"timer": ""
-},
-{
-"kat": "Maskiner og utstyr",
-"tittel": "Ny Tuchel-Sweep Profi Champ feiekost, overligger selges gunstig.",
-"kode": "477838137",
-"pris": "119 000 kr",
-"bilde": "https://images.finncdn.no/dynamic/default/item/477838137/b0f35c5b-618a-4c0a-916a-6cd8c789cbda",
-"aar": "2022",
 "sted": "Sarpsborg",
 "timer": ""
 },
