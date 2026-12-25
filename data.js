@@ -1,6 +1,16 @@
 // Annonser fra FINN – Eik Senteret (oppdateres automatisk hver morgen)
-window.OPPDATERT = "2026-12-24";
+window.OPPDATERT = "2026-12-25";
 window.ANNONSER = [
+{
+"kat": "Traktor",
+"tittel": "John Deere R6125",
+"kode": "482858701",
+"pris": "699 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/482858701/060c1ac7-4c6f-4f2f-b326-532430ad1ce7",
+"aar": "2013",
+"sted": "Gjøvik",
+"timer": "3 720 timer"
+},
 {
 "kat": "Traktor",
 "tittel": "Valtra A134",
@@ -83,16 +93,6 @@ window.ANNONSER = [
 },
 {
 "kat": "Traktor",
-"tittel": "John Deere R6125",
-"kode": "482858701",
-"pris": "699 000 kr",
-"bilde": "https://images.finncdn.no/dynamic/default/item/482858701/060c1ac7-4c6f-4f2f-b326-532430ad1ce7",
-"aar": "2013",
-"sted": "Gjøvik",
-"timer": "3 720 timer"
-},
-{
-"kat": "Traktor",
 "tittel": "Massey Ferguson 1765 M Hydrostat",
 "kode": "482651388",
 "pris": "725 000 kr",
@@ -160,16 +160,6 @@ window.ANNONSER = [
 "aar": "2019",
 "sted": "Sarpsborg",
 "timer": "5 263 timer"
-},
-{
-"kat": "Traktor",
-"tittel": "Massey Ferguson 390T",
-"kode": "481244660",
-"pris": "185 000 kr",
-"bilde": "https://images.finncdn.no/dynamic/default/item/481244660/89800caa-a102-46e9-b609-fc612cd59120",
-"aar": "1987",
-"sted": "Dokka",
-"timer": "5 400 timer"
 },
 {
 "kat": "Traktor",
