@@ -1,5 +1,5 @@
 // Annonser fra FINN – Eik Senteret (oppdateres automatisk hver morgen)
-window.OPPDATERT = "2026-12-26";
+window.OPPDATERT = "2026-12-27";
 window.ANNONSER = [
 {
 "kat": "Traktor",
@@ -13,13 +13,13 @@ window.ANNONSER = [
 },
 {
 "kat": "Traktor",
-"tittel": "Valtra A134",
-"kode": "477772633",
-"pris": "580 000 kr",
-"bilde": "https://images.finncdn.no/dynamic/default/item/477772633/71a15701-6df6-4c13-b375-6894141dcd28",
-"aar": "2020",
+"tittel": "CLAAS 460 ARION",
+"kode": "479905785",
+"pris": "735 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/479905785/94d7b0d2-a4a2-476a-85c5-4ec7b488003b",
+"aar": "2018",
 "sted": "Sarpsborg",
-"timer": "2 494 timer"
+"timer": "1 653 timer"
 },
 {
 "kat": "Traktor",
@@ -30,16 +30,6 @@ window.ANNONSER = [
 "aar": "2017",
 "sted": "Sarpsborg",
 "timer": "6 122 timer"
-},
-{
-"kat": "Traktor",
-"tittel": "CLAAS 460 ARION",
-"kode": "479905785",
-"pris": "750 000 kr",
-"bilde": "https://images.finncdn.no/dynamic/default/item/479905785/94d7b0d2-a4a2-476a-85c5-4ec7b488003b",
-"aar": "2018",
-"sted": "Sarpsborg",
-"timer": "1 653 timer"
 },
 {
 "kat": "Traktor",
