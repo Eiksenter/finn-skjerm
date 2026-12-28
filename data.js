@@ -1,16 +1,6 @@
 // Annonser fra FINN – Eik Senteret (oppdateres automatisk hver morgen)
-window.OPPDATERT = "2026-12-27";
+window.OPPDATERT = "2026-12-28";
 window.ANNONSER = [
-{
-"kat": "Traktor",
-"tittel": "John Deere R6125",
-"kode": "482858701",
-"pris": "699 000 kr",
-"bilde": "https://images.finncdn.no/dynamic/default/item/482858701/060c1ac7-4c6f-4f2f-b326-532430ad1ce7",
-"aar": "2013",
-"sted": "Gjøvik",
-"timer": "3 720 timer"
-},
 {
 "kat": "Traktor",
 "tittel": "CLAAS 460 ARION",
@@ -80,6 +70,16 @@ window.ANNONSER = [
 "aar": "2025",
 "sted": "Sarpsborg",
 "timer": "185 timer"
+},
+{
+"kat": "Traktor",
+"tittel": "John Deere R6125",
+"kode": "482858701",
+"pris": "699 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/482858701/060c1ac7-4c6f-4f2f-b326-532430ad1ce7",
+"aar": "2013",
+"sted": "Gjøvik",
+"timer": "3 720 timer"
 },
 {
 "kat": "Traktor",
