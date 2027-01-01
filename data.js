@@ -1,5 +1,5 @@
 // Annonser fra FINN – Eik Senteret (oppdateres automatisk hver morgen)
-window.OPPDATERT = "2026-12-31";
+window.OPPDATERT = "2027-01-01";
 window.ANNONSER = [
 {
 "kat": "Traktor",
@@ -223,6 +223,16 @@ window.ANNONSER = [
 },
 {
 "kat": "Maskiner og utstyr",
+"tittel": "Amazone UX 4300 24 meter bom.",
+"kode": "477766438",
+"pris": "335 000 kr",
+"bilde": "https://images.finncdn.no/dynamic/default/item/477766438/349be07d-e2b4-449f-993c-02c4d6158c69",
+"aar": "2008",
+"sted": "Sarpsborg",
+"timer": ""
+},
+{
+"kat": "Maskiner og utstyr",
 "tittel": "Ny Tuchel-Sweep Profi Champ feiekost, overligger selges gunstig.",
 "kode": "477838137",
 "pris": "110 000 kr",
@@ -428,16 +438,6 @@ window.ANNONSER = [
 "pris": "150 000 kr",
 "bilde": "https://images.finncdn.no/dynamic/default/item/452509617/d2cf7516-a966-401e-add2-b4f44da71a95",
 "aar": "2011",
-"sted": "Sarpsborg",
-"timer": ""
-},
-{
-"kat": "Maskiner og utstyr",
-"tittel": "Amazone UX 4300 24 meter bom.",
-"kode": "477766438",
-"pris": "350 000 kr",
-"bilde": "https://images.finncdn.no/dynamic/default/item/477766438/349be07d-e2b4-449f-993c-02c4d6158c69",
-"aar": "2008",
 "sted": "Sarpsborg",
 "timer": ""
 }
