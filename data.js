@@ -1,5 +1,5 @@
 // Annonser fra FINN – Eik Senteret (oppdateres automatisk hver morgen)
-window.OPPDATERT = "2027-01-01";
+window.OPPDATERT = "2027-01-02";
 window.ANNONSER = [
 {
 "kat": "Traktor",
